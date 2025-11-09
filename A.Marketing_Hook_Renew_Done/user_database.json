@@ -1,0 +1,19 @@
+{
+  "users": {
+    "d9e0c41a4b7bc87a07f4cf7254772e0e": {
+      "name": "Sarvesh",
+      "email": "ss@gmail.com",
+      "company": "EKL",
+      "registered_at": "2025-10-02T17:15:21.669484",
+      "last_activity": "2025-10-02T17:44:50.702694",
+      "total_queries": 4,
+      "session_ids": [
+        "7d8ad544-318e-4de5-b590-f459c3d0b847"
+      ],
+      "status": "active"
+    }
+  },
+  "total_users": 1,
+  "created_at": "2025-10-02T16:05:16.741422",
+  "last_updated": "2025-10-02T17:44:50.702694"
+}

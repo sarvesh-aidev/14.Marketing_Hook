@@ -1,0 +1,152 @@
+{
+  "users": {
+    "4b44ae38": {
+      "user_id": "4b44ae38",
+      "name": "Sj",
+      "email": "sj@ekl.com",
+      "company": "EKL",
+      "session_id": "0697f4cd-7088-4112-b2f7-61e0c6b195b6",
+      "registered_at": "2025-09-30T22:49:05.990862",
+      "total_queries": 0
+    },
+    "fef689a7": {
+      "user_id": "fef689a7",
+      "name": "Akash",
+      "email": "akash@ekl.com",
+      "company": "EKL",
+      "session_id": "2dd49693-7a21-41ac-a96a-a747b493f956",
+      "registered_at": "2025-09-30T23:07:32.583705",
+      "total_queries": 2
+    },
+    "acde7403": {
+      "user_id": "acde7403",
+      "name": "Sagar",
+      "email": "sagar@ekl.com",
+      "company": "EKL",
+      "session_id": "7967b330-59b3-4c8b-af4a-762cc5b06c31",
+      "registered_at": "2025-09-30T23:17:26.095954",
+      "total_queries": 3,
+      "automotive_focus": true,
+      "last_activity": "2025-09-30T23:29:10.005893"
+    },
+    "e085479f": {
+      "user_id": "e085479f",
+      "name": "Sarvesh",
+      "email": "sarvesh@tcs.com",
+      "company": "TCS",
+      "session_id": "205344a0-3425-4c06-81f1-28a428c96840",
+      "registered_at": "2025-09-30T23:36:43.786489",
+      "total_queries": 3,
+      "automotive_focus": true,
+      "last_activity": "2025-09-30T23:43:16.327203"
+    },
+    "baeba3be": {
+      "user_id": "baeba3be",
+      "name": "SS",
+      "email": "ss@tcs.com",
+      "company": "TCS",
+      "session_id": "bbc32e61-a222-42a8-9585-8b43ed5703f0",
+      "registered_at": "2025-09-30T23:53:00.332890",
+      "total_queries": 2,
+      "automotive_focus": true,
+      "last_activity": "2025-10-01T00:01:31.019582"
+    },
+    "9eac7c06": {
+      "user_id": "9eac7c06",
+      "name": "Vinay",
+      "email": "vinay@tcs.com",
+      "company": "TCS",
+      "session_id": "1fe2fd0b-e486-4628-9d71-d4595e838a38",
+      "registered_at": "2025-10-01T00:08:18.909124",
+      "total_queries": 7,
+      "automotive_focus": true,
+      "last_activity": "2025-10-01T00:23:31.529543",
+      "first_interaction": false
+    },
+    "28d271e0": {
+      "user_id": "28d271e0",
+      "name": "SSS",
+      "email": "sss@gmail.com",
+      "company": "SSSS",
+      "session_id": "e977a5f9-6292-4270-b805-1b0b2492a215",
+      "registered_at": "2025-10-02T11:19:00.582126",
+      "total_queries": 2,
+      "automotive_focus": true,
+      "last_activity": "2025-10-02T11:30:45.660144",
+      "first_interaction": false
+    },
+    "c33ee8ff": {
+      "user_id": "c33ee8ff",
+      "name": "Joy",
+      "email": "joy@tcs.com",
+      "company": "TCS",
+      "session_id": "60cccc47-c9c3-4c76-8834-e97cf48e8c02",
+      "registered_at": "2025-10-02T11:38:53.916469",
+      "total_queries": 0,
+      "automotive_focus": true,
+      "last_activity": "2025-10-02T11:38:53.916469",
+      "first_interaction": true
+    },
+    "4ce730a6": {
+      "user_id": "4ce730a6",
+      "name": "Piyus",
+      "email": "piyu@gmail.com",
+      "company": "EKL",
+      "session_id": "1eb29959-cb9c-457b-9509-dc1ef4faafc3",
+      "registered_at": "2025-10-02T11:49:56.049569",
+      "total_queries": 2,
+      "automotive_focus": true,
+      "last_activity": "2025-10-02T11:51:05.989382",
+      "first_interaction": false
+    },
+    "91b1e2be": {
+      "user_id": "91b1e2be",
+      "name": "Piyush",
+      "email": "piyu@tcs.com",
+      "company": "Piyu",
+      "session_id": "5e3d21de-2457-43b9-8ef2-e0db24524150",
+      "registered_at": "2025-10-02T12:06:21.421890",
+      "total_queries": 2,
+      "automotive_focus": true,
+      "last_activity": "2025-10-02T12:09:10.927416",
+      "first_interaction": false
+    },
+    "f365fc3a": {
+      "user_id": "f365fc3a",
+      "name": "Hey",
+      "email": "hey@gmail.com",
+      "company": "Hey",
+      "session_id": "d8bc01e1-e2c2-4289-9901-7e0cd37827a8",
+      "registered_at": "2025-10-02T13:37:02.983716",
+      "total_queries": 13,
+      "automotive_focus": true,
+      "last_activity": "2025-10-02T13:54:07.244523",
+      "first_interaction": false
+    },
+    "a1ce172a": {
+      "user_id": "a1ce172a",
+      "name": "Working",
+      "email": "work@work.com",
+      "company": "Work",
+      "session_id": "1f714cfe-e7bf-4a8a-98a9-928eb1f5935f",
+      "registered_at": "2025-10-02T13:56:21.492299",
+      "total_queries": 4,
+      "automotive_focus": true,
+      "last_activity": "2025-10-02T13:58:32.209724",
+      "first_interaction": false
+    },
+    "cc78472b": {
+      "user_id": "cc78472b",
+      "name": "Sarvesh",
+      "email": "sarvesh@gmail.com",
+      "company": "TCS",
+      "session_id": "3e9f29d1-8ca8-4dc8-870c-11b60583ee7f",
+      "registered_at": "2025-10-02T16:20:22.221741",
+      "total_queries": 4,
+      "automotive_focus": true,
+      "last_activity": "2025-10-02T16:22:42.129334",
+      "first_interaction": false
+    }
+  },
+  "total_users": 13
+}

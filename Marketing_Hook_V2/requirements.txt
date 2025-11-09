@@ -1,0 +1,14 @@
+streamlit
+langchain
+langchain-community
+faiss-cpu
+sentence-transformers
+beautifulsoup4
+tiktoken
+requests
+pydantic
+sqlalchemy
+python-dotenv
+unstructured
+pdfminer.six
+pypdf
